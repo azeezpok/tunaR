@@ -1,0 +1,7 @@
+source,rfmo,source_page,coverage,access_notes
+IOTC,IOTC,https://iotc.org/data/datasets,"Catch; catch-effort; size-frequency; fleet; biology; tagging; FAD reporting","Public and controlled datasets; tagging access may require application"
+ICCAT,ICCAT,https://www.iccat.int/en/accesingdb.html,"Task 1; Task 2; operation mode FAD/free school; size; catch-at-size","Public statistical products; some detailed data controlled"
+WCPFC,WCPFC,https://www.wcpfc.int/public-domain,"Catch; effort; size; operational and FAD-related reporting","Some public-domain datasets require registration and aggregation compliance"
+IATTC,IATTC,https://www.iattc.org/en-US/Data/Public-domain,"Catch; effort; set type; size; FAD reporting","Public-domain data and separately controlled detailed data"
+CCSBT,CCSBT,https://www.ccsbt.org/en/content/sbt-data,"Southern bluefin tuna catch; effort; size; stock assessment","Do not assume dedicated public FAD data are available"
+GTA,GTA,https://www.fao.org/fishery/en/collection/global-tuna-atlas,"Harmonised catch and effort from five tRFMOs","Check Zenodo record metadata and licence for each release"

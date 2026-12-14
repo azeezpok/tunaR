@@ -1,0 +1,7 @@
+rfmo,domain,known_public_entry_point,initial_assessment,notes
+IOTC,FAD catch and effort,https://iotc.org/data/datasets,"Potentially available through type-of-school fields and FAD working-party datasets","Check current CE schema and dataset-level public access"
+IOTC,FAD deployment and buoy,https://iotc.org/,"Detailed reporting framework exists; access may be controlled","Do not infer public access from reporting obligation"
+ICCAT,FAD/free-school catch effort,https://www.iccat.int/en/accesingdb.html,"Task 2 operation-mode statistics listed for tropical purse seine","Page currently identifies FAD/free-school mode series; inspect download metadata"
+WCPFC,FAD/free-school catch effort,https://www.wcpfc.int/public-domain,"Potentially available through set-type/school-type fields","Check registration, data access rules and aggregation thresholds"
+IATTC,FAD catch effort and reporting,https://www.iattc.org/en-US/Data/Public-domain,"Set-type and FAD reporting are relevant","Inspect public-domain file dictionaries; detailed buoy data may be restricted"
+CCSBT,FAD-specific series,https://www.ccsbt.org/en/content/sbt-data,"No comparable public FAD dataset confirmed in initial review","Treat as unavailable until verified; do not infer values"

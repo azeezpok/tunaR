@@ -1,0 +1,30 @@
+---
+title: "Data access, provenance and responsible use"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Data access, provenance and responsible use}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+# Principles
+
+`tunaR` is an access and harmonisation layer, not an unauthorised mirror.
+
+For each resource, retain the source organisation, dataset identifier, title,
+original URL, access date, publication/version date, licence or usage terms,
+original field names, units, spatial/temporal resolution and transformations.
+
+## Access classes
+
+- Public download: downloadable without login, subject to published terms.
+- Registration-controlled: user must register and follow provider requirements.
+- Application-controlled: formal application or approval is required.
+- Confidential/restricted: do not retrieve or redistribute through tunaR.
+
+## FAD-specific safeguards
+
+A FAD reporting requirement does not imply that all submitted deployment,
+buoy-position, vessel-level or operational records are public. Keep the
+operation type, access status, aggregation level and source-specific code
+mapping explicit. Do not infer DFAD versus AFAD from a generic FAD label.

@@ -1,0 +1,38 @@
+Package: tunaR
+Title: Access, Harmonise and Analyse Tuna RFMO Fisheries and FAD Data
+Version: 0.4.0
+Authors@R: c(
+    person("Abdul Azeez P", "Abdul Azeez P", role = c("aut", "cre"),
+           email = "azeez.cr7@gmail.com")
+    )
+Description: An extensible R framework to discover, access, document, import,
+    validate, and harmonise publicly available fisheries and scientific data
+    from the five tuna Regional Fisheries Management Organisations (tRFMOs)
+    and selected global harmonised tuna data products. Includes data-domain
+    registries and FAD operation classification utilities for drifting FADs,
+    anchored FADs, free-school sets, natural floating objects, and unknown
+    operation types. Access and redistribution conditions remain those of
+    each original data provider.
+License: MIT + file LICENSE
+URL: https://github.com/azeezpok/tunaR
+BugReports: https://github.com/azeezpok/tunaR/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports:
+    httr2,
+    rvest,
+    xml2,
+    readr,
+    utils,
+    tools,
+    stats
+Suggests:
+    readxl,
+    jsonlite,
+    sf,
+    dplyr,
+    testthat (>= 3.0.0),
+    roxygen2,
+    devtools
+Config/testthat/edition: 3
