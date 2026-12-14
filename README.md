@@ -33,7 +33,7 @@ not bypass authentication or access restrictions.
 
 ```r
 install.packages("remotes")
-remotes::install_github("your-org/tunaR")
+remotes::install_github("azeezpok/tunaR")
 ```
 
 ## Discover the five RFMOs
