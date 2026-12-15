@@ -6,3 +6,5 @@
 *.tar.gz
 .DS_Store
 data-raw/downloads/
+/doc/
+/Meta/

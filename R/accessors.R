@@ -47,7 +47,18 @@ get_fad_biology <- function(path, ...) read_rfmo_data(path, ...)
 #' @rdname get_catch
 #' @export
 get_fad_bycatch <- function(path, ...) read_rfmo_data(path, ...)
-#' @rdname get_catch
+#' Compare FAD-associated and free-school data
+#'
+#' Provides a comparison of FAD-associated and free-school
+#' fisheries data using the tunaR comparison interface.
+#'
+#' @param data Dataset containing FAD-associated and/or
+#' free-school fisheries information.
+#' @param ... Additional arguments passed to
+#' [compare_fad_free_school()].
+#'
+#' @return A comparison of FAD-associated and free-school data.
+#'
 #' @export
 compare_fad_free_school_data <- function(data, ...) {
   compare_fad_free_school(data, ...)
