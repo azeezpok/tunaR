@@ -1,6 +1,6 @@
 Package: tunaR
 Title: Access, Harmonise and Analyse Tuna RFMO Fisheries and FAD Data
-Version: 0.4.0
+Version: 0.4.1
 Authors@R: c(
     person("Abdul Azeez P", "Abdul Azeez P", role = c("aut", "cre"),
            email = "azeez.cr7@gmail.com")

@@ -1,3 +1,12 @@
+# tunaR 0.4.1
+
+## Improvements
+* Improved package documentation.
+* Added dedicated documentation for FAD and free-school comparison.
+* Configured and validated the data governance vignette.
+* Resolved package documentation warnings.
+* Achieved a clean R CMD check on macOS.
+
 # tunaR 0.4.0
 
 - Rebuilt the project as a comprehensive five-tRFMO framework.
